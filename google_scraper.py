@@ -279,7 +279,7 @@ st.markdown("""
 
 st.markdown('<h1 class="main-header">⚡ Ultra-Fast Google Maps Scraper</h1>', unsafe_allow_html=True)
 
-# Initialize session state
+# Initialize session stateee
 if 'live_results' not in st.session_state:
     st.session_state.live_results = pd.DataFrame()
 if 'final_results' not in st.session_state:
